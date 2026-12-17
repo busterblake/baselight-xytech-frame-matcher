@@ -1,0 +1,24 @@
+# Local settings and credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# Local development
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Local data and generated files
+*.csv
+temp.txt
